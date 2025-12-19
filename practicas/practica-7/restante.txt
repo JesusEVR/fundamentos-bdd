@@ -1,0 +1,442 @@
+
+---     5 UPDATES (por tabla)     ---
+
+
+-- Entidades
+
+-- 1. Hospital
+
+UPDATE hospital.hospital SET nombre_hospital = 'Hospital Doña Cuca Santa María' WHERE ubicacion_hospital = 'Calle de la Salud 101, Ciudad Nueva, Edo. Central';
+UPDATE hospital.hospital SET nombre_hospital = 'Hospital Don Luis' WHERE ubicacion_hospital = 'Plaza de la Aurora 567, Sector Este, Ciudad Solar';
+UPDATE hospital.hospital SET nombre_hospital = 'Hospital Paco Santo' WHERE ubicacion_hospital = 'Avenida del Sol 345, Distrito Jardín, Cd Luminosa';
+UPDATE hospital.hospital SET nombre_hospital = 'Hospital Fernandez' WHERE ubicacion_hospital = 'Plaza de los Santos 678, Sector Norte, Cd Valle';
+UPDATE hospital.hospital SET nombre_hospital = 'Hospital Politecnico' WHERE ubicacion_hospital = 'Calle de la Salud 101, Ciudad Nueva, Edo. Central';
+
+-- 2. Medico
+
+UPDATE hospital.medico SET ubicacion_hospital = 'Avenida Esperanza 234, Barrio de la Paz, Región N' WHERE curp_medico = 'AUMB920920MDFLGR15';
+UPDATE hospital.medico SET ubicacion_hospital = 'Calle de la Salud 101, Ciudad Nueva, Edo. Central' WHERE curp_medico = 'VAHR901105HDFNRR16';
+UPDATE hospital.medico SET ubicacion_hospital = 'Avenida del Sol 345, Distrito Jardín, Cd Luminosa' WHERE curp_medico = 'MECP950624MDFNGR17';
+UPDATE hospital.medico SET ubicacion_hospital = 'Plaza de la Aurora 567, Sector Este, Ciudad Solar' WHERE curp_medico = 'PASA880117HDFRNN18';
+UPDATE hospital.medico SET ubicacion_hospital = 'Calle Progreso 789, Urban. Bella Vista, Edo Verde' WHERE curp_medico = 'ORQV920712MDFNCR19';
+
+-- 2.1. Especialidad medico
+
+UPDATE hospital.especialidad_medico SET especialidad = 'Cronomedicina' WHERE curp_medico = 'AUMB920920MDFLGR15' ;
+UPDATE hospital.especialidad_medico SET especialidad = 'Nanocirugía' WHERE curp_medico = 'VAHR901105HDFNRR16' ;
+UPDATE hospital.especialidad_medico SET especialidad = 'Psicología Interespecie' WHERE curp_medico = 'MECP950624MDFNGR17' ;
+UPDATE hospital.especialidad_medico SET especialidad = 'Genética Holográfica' WHERE curp_medico = 'PASA880117HDFRNN18' ;
+UPDATE hospital.especialidad_medico SET especialidad = 'Medicina Virtual' WHERE curp_medico = 'ORQV920712MDFNCR19' ;
+
+
+-- 2.2. Horas atencion medico
+
+UPDATE hospital.horas_atencion_medico SET hora_atencion = '02:15 pm' WHERE curp_medico = 'AUMB920920MDFLGR15';
+UPDATE hospital.horas_atencion_medico SET hora_atencion = '03:30 pm' WHERE curp_medico = 'VAHR901105HDFNRR16';
+UPDATE hospital.horas_atencion_medico SET hora_atencion = '04:45 pm' WHERE curp_medico = 'MECP950624MDFNGR17';
+UPDATE hospital.horas_atencion_medico SET hora_atencion = '05:00 pm' WHERE curp_medico = 'PASA880117HDFRNN18';
+UPDATE hospital.horas_atencion_medico SET hora_atencion = '06:10 pm' WHERE curp_medico = 'ORQV920712MDFNCR19';
+
+-- 2.3. Contacto medico
+
+UPDATE hospital.contacto_medico SET detalles_contacto = '(555) 101-2021' WHERE curp_medico = 'AUMB920920MDFLGR15';
+UPDATE hospital.contacto_medico SET detalles_contacto = '(555) 101-2022' WHERE curp_medico = 'VAHR901105HDFNRR16';
+UPDATE hospital.contacto_medico SET detalles_contacto = '(555) 101-2023' WHERE curp_medico = 'MECP950624MDFNGR17';
+UPDATE hospital.contacto_medico SET detalles_contacto = '(555) 101-2024' WHERE curp_medico = 'PASA880117HDFRNN18';
+UPDATE hospital.contacto_medico SET detalles_contacto = '(555) 101-2025' WHERE curp_medico = 'ORQV920712MDFNCR19';
+
+-- 3. Paciente
+
+UPDATE hospital.paciente SET nombre_completo = 'Juan Olmeca Pérez Rodriguez' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.paciente SET nombre = 'Juan Olmeca' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.paciente SET apellido_materno = 'Rodriguez' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.paciente SET nombre_completo = 'Ana López Pérez' WHERE curp_paciente ='LOAN820415MDFJNR04';
+UPDATE hospital.paciente SET apellido_materno = 'Pérez' WHERE curp_paciente = 'LOAN820415MDFJNR04';
+
+-- 3.1. Correo paciente
+
+UPDATE hospital.correo_paciente SET correo = 'juan.olmeca@gmail.com' WHERE curp_paciente = 'PEJU800101HDFJNR03' ;
+UPDATE hospital.correo_paciente SET correo = 'ana.perez@gmail.com' WHERE curp_paciente = 'LOAN820415MDFJNR04' ;
+UPDATE hospital.correo_paciente SET correo = 'c.m@gmail.com' WHERE curp_paciente = 'MACA770630HDFJNR05' ;
+UPDATE hospital.correo_paciente SET correo = 'mjrrrk@gmail.com' WHERE curp_paciente = 'FEAM750805MDFJNR06' ;
+UPDATE hospital.correo_paciente SET correo = 'shklink@gmail.com' WHERE curp_paciente = 'GOLU900215HDFJNR07' ;
+
+-- 4. Historial medico
+
+UPDATE hospital.historial_medico SET diagnostico = 'COVID' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.historial_medico SET diagnostico = 'Lexema' WHERE curp_paciente = 'LOAN820415MDFJNR04';
+UPDATE hospital.historial_medico SET diagnostico = 'Vómito' WHERE curp_paciente = 'MACA770630HDFJNR05';
+UPDATE hospital.historial_medico SET diagnostico = 'Viruela' WHERE curp_paciente = 'FEAM750805MDFJNR06';
+UPDATE hospital.historial_medico SET diagnostico = 'Acné' WHERE curp_paciente = 'GOLU900215HDFJNR07';
+
+-- 4.1. Recetas previas
+
+UPDATE hospital.recetas_previas_paciente SET receta_previa = 'Hormonas tiredas' WHERE nombre_propietario = 'Andrés Pérez';
+UPDATE hospital.recetas_previas_paciente SET receta_previa = 'Bronco' WHERE nombre_propietario = 'Gabriela Ruiz';
+UPDATE hospital.recetas_previas_paciente SET receta_previa = 'Suplementos de azufre' WHERE nombre_propietario = 'Fernando Díaz';
+UPDATE hospital.recetas_previas_paciente SET receta_previa = 'Medicamentos para depresion' WHERE nombre_propietario = 'Claudia Martínez';
+UPDATE hospital.recetas_previas_paciente SET receta_previa = 'Medicamentos supresores' WHERE nombre_propietario = 'Óscar López';
+
+-- 4.2. Alergias
+
+UPDATE hospital.alergias_paciente SET alergia ='Oxígeno' WHERE nombre_propietario ='Andrés Pérez';
+UPDATE hospital.alergias_paciente SET alergia ='Cacahuates' WHERE nombre_propietario ='Gabriela Ruiz';
+UPDATE hospital.alergias_paciente SET alergia ='Agua' WHERE nombre_propietario ='Fernando Díaz';
+UPDATE hospital.alergias_paciente SET alergia ='Chocolate amargo' WHERE nombre_propietario ='Claudia Martínez';
+UPDATE hospital.alergias_paciente SET alergia ='Pasta' WHERE nombre_propietario = 'Óscar López';
+
+-- 4.3. Antescedentes
+
+UPDATE hospital.antescedentes_paciente SET antescedente = 'Cáncer de piel' WHERE nombre_propietario = 'Andrés Pérez';
+UPDATE hospital.antescedentes_paciente SET antescedente = 'Tumor cerebral' WHERE nombre_propietario = 'Gabriela Ruiz';
+UPDATE hospital.antescedentes_paciente SET antescedente = 'Ninguno' WHERE nombre_propietario = 'Fernando Díaz';
+UPDATE hospital.antescedentes_paciente SET antescedente = 'Resfriado' WHERE nombre_propietario = 'Claudia Martínez';
+UPDATE hospital.antescedentes_paciente SET antescedente = 'Intoxicación' WHERE nombre_propietario = 'Óscar López';
+
+-- 4.4. Tratamientos previos
+
+UPDATE hospital.tratamientos_previos_paciente SET tratamiento_previo = 'Contra cancer de piel' WHERE nombre_propietario = 'Andrés Pérez';
+UPDATE hospital.tratamientos_previos_paciente SET tratamiento_previo = 'Contra tumor cerebral' WHERE nombre_propietario = 'Gabriela Ruiz';
+UPDATE hospital.tratamientos_previos_paciente SET tratamiento_previo = 'Ninguno' WHERE nombre_propietario = 'Fernando Díaz';
+UPDATE hospital.tratamientos_previos_paciente SET tratamiento_previo = 'Paracetamol' WHERE nombre_propietario = 'Claudia Martínez';
+UPDATE hospital.tratamientos_previos_paciente SET tratamiento_previo = 'Desintoxicante' WHERE nombre_propietario = 'Óscar López';
+
+-- 4.5. Visitas ambulatorias
+
+UPDATE hospital.visitas_ambulatorias_paciente SET visita_ambulatoria = 'Visita por cáncer de piel' WHERE nombre_propietario = 'Andrés Pérez';
+UPDATE hospital.visitas_ambulatorias_paciente SET visita_ambulatoria = 'Visita contra tumor Cerebral' WHERE nombre_propietario = 'Gabriela Ruiz';
+UPDATE hospital.visitas_ambulatorias_paciente SET visita_ambulatoria = 'Ninguna' WHERE nombre_propietario = 'Fernando Díaz';
+UPDATE hospital.visitas_ambulatorias_paciente SET visita_ambulatoria = 'Visita por Resfriado' WHERE nombre_propietario = 'Claudia Martínez';
+UPDATE hospital.visitas_ambulatorias_paciente SET visita_ambulatoria = 'Visita por Intoxicación' WHERE nombre_propietario = 'Óscar López';
+
+-- 4.6. Hospitalizaciones
+
+UPDATE hospital.hospitalizaciones_paciente SET hospitalizacion = 'Hospitalización por cáncer de piel' WHERE nombre_propietario = 'Andrés Pérez';
+UPDATE hospital.hospitalizaciones_paciente SET hospitalizacion = 'Hospitalización por tumor cerebral' WHERE nombre_propietario = 'Gabriela Ruiz';
+UPDATE hospital.hospitalizaciones_paciente SET hospitalizacion = 'Ninguna' WHERE nombre_propietario = 'Fernando Díaz';
+UPDATE hospital.hospitalizaciones_paciente SET hospitalizacion = 'Hospitalización por cáncer de garganta' WHERE nombre_propietario = 'Jorge Morales';
+UPDATE hospital.hospitalizaciones_paciente SET hospitalizacion = 'Hospitalización por Intoxicación' WHERE nombre_propietario = 'Óscar López';
+
+-- 5. Equipo Medico
+
+UPDATE hospital.equipo_medico SET antiguedad = 'Nuevo' WHERE numero_serie = 'MCNCI44556689';
+UPDATE hospital.equipo_medico SET antiguedad = 'Nuevo' WHERE numero_serie = 'SPQ5566SS7799';
+UPDATE hospital.equipo_medico SET antiguedad = 'Nuevo' WHERE numero_serie = 'KSJ22334455S6';
+UPDATE hospital.equipo_medico SET antiguedad = 'Nuevo' WHERE numero_serie = 'BH7788990R011';
+UPDATE hospital.equipo_medico SET antiguedad = 'Nuevo' WHERE numero_serie = 'EQ99001122I33';
+
+-- 6. Cita
+
+UPDATE hospital.cita SET estado = 'Cancelada' WHERE nombre_especialista = 'Beatriz Elena Aguilar Muñoz';
+UPDATE hospital.cita SET estado = 'Cancelada' WHERE nombre_especialista = 'Alejandro Iván Paredes Sánchez';
+UPDATE hospital.cita SET estado = 'Cancelada' WHERE nombre_especialista = 'Diana Lucía Morales Zamora';
+UPDATE hospital.cita SET estado = 'Cancelada' WHERE nombre_especialista = 'Sergio Ramón Ortiz Jiménez';
+UPDATE hospital.cita SET estado = 'Cancelada' WHERE nombre_especialista = 'Camila Alejandra Guzmán Ortiz';
+
+-- 7. Habitacion
+
+UPDATE hospital.habitacion SET curp_paciente = 'GOLU900215HDFJNR07' WHERE numero_habitacion = 1;
+UPDATE hospital.habitacion SET curp_paciente = 'PEJU800101HDFJNR03' WHERE numero_habitacion = 2;
+UPDATE hospital.habitacion SET curp_paciente = 'LOAN820415MDFJNR04' WHERE numero_habitacion = 3;
+UPDATE hospital.habitacion SET curp_paciente = 'MACA770630HDFJNR05' WHERE numero_habitacion = 4;
+UPDATE hospital.habitacion SET curp_paciente = 'FEAM750805MDFJNR06' WHERE numero_habitacion = 5;
+
+-- 8. Cama
+
+UPDATE hospital.cama SET ocupacion = 'No' WHERE numero_cama = 101;
+UPDATE hospital.cama SET ocupacion = 'No' WHERE numero_cama = 103;
+UPDATE hospital.cama SET ocupacion = 'No' WHERE numero_cama = 105;
+UPDATE hospital.cama SET ocupacion = 'No' WHERE numero_cama = 107;
+UPDATE hospital.cama SET ocupacion = 'No' WHERE numero_cama = 113;
+
+-- 9. Factura
+
+UPDATE hospital.factura SET servicios_medicos = 'Consulta psicológica, Terapia de grupo' WHERE codigo_identificador = 101;
+UPDATE hospital.factura SET servicios_medicos = 'Cirugía menor, Anestesia local' WHERE codigo_identificador = 102;
+UPDATE hospital.factura SET servicios_medicos = 'Consulta dermatológica, Tratamiento láser' WHERE codigo_identificador = 103;
+UPDATE hospital.factura SET servicios_medicos = 'Revisión cardiológica, Electrocardiograma' WHERE codigo_identificador = 104;
+UPDATE hospital.factura SET servicios_medicos = 'Consulta general, Análisis de sangre' WHERE codigo_identificador = 105;
+
+-- 10. Informe financiero
+
+UPDATE hospital.informe_financiero SET activos = 840000 WHERE id_informe = 1;
+UPDATE hospital.informe_financiero SET activos = 1025320 WHERE id_informe = 2;
+UPDATE hospital.informe_financiero SET activos = 964650 WHERE id_informe = 3;
+UPDATE hospital.informe_financiero SET activos = 840030 WHERE id_informe = 4;
+UPDATE hospital.informe_financiero SET activos = 890000 WHERE id_informe = 5;
+
+-- Relaciones
+
+-- 11. Usar
+
+UPDATE hospital.usar SET curp_medico = 'ORQV920712MDFNCR19' WHERE numero_serie = 'CCG1234567890';
+UPDATE hospital.usar SET curp_medico = 'AUMB920920MDFLGR15' WHERE numero_serie = 'AAG0987654321 ';
+UPDATE hospital.usar SET curp_medico = 'VAHR901105HDFNRR16' WHERE numero_serie = 'EQY1122334455';
+UPDATE hospital.usar SET curp_medico = 'MECP950624MDFNGR17' WHERE numero_serie = 'SPQ5566SS7799';
+UPDATE hospital.usar SET curp_medico = 'PASA880117HDFRNN18' WHERE numero_serie = 'KSJ22334455S6';
+
+-- 12. Trasladar
+
+UPDATE hospital.trasladar SET ubicacion_nuevo_destino = 'Plaza de la Aurora 567, Sector Este, Ciudad Solar' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.trasladar SET ubicacion_nuevo_destino = 'Plaza de los Santos 678, Sector Norte, Cd Valle' WHERE curp_paciente = 'LOAN820415MDFJNR04';
+UPDATE hospital.trasladar SET ubicacion_nuevo_destino = 'Avenida Esperanza 234, Barrio de la Paz, Región N' WHERE curp_paciente = 'MACA770630HDFJNR05';
+UPDATE hospital.trasladar SET ubicacion_nuevo_destino = 'Calle de la Salud 101, Ciudad Nueva, Edo. Central' WHERE curp_paciente = 'FEAM750805MDFJNR06';
+UPDATE hospital.trasladar SET ubicacion_nuevo_destino = 'Plaza del Valle 345, Zona Centro, Cd Eterna' WHERE curp_paciente = 'GOLU900215HDFJNR07';
+
+-- 13. Dar de alta
+
+UPDATE hospital.dar_de_alta SET fecha_alta = '2024-01-21, 11:00 am' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.dar_de_alta SET fecha_alta = '2024-02-29, 12:00 am' WHERE curp_paciente = 'LOAN820415MDFJNR04';
+UPDATE hospital.dar_de_alta SET fecha_alta = '2024-03-19, 13:00 pm' WHERE curp_paciente = 'MACA770630HDFJNR05';
+UPDATE hospital.dar_de_alta SET fecha_alta = '2024-04-10, 04:00 pm' WHERE curp_paciente = 'FEAM750805MDFJNR06';
+UPDATE hospital.dar_de_alta SET fecha_alta = '2024-05-29, 05:15 pm' WHERE curp_paciente = 'GOLU900215HDFJNR07';
+
+-- 14. Notificar
+
+UPDATE hospital.notificar SET curp_paciente = 'LOAN820415MDFJNR04' WHERE nombre_especialista = 'Beatriz Elena Aguilar Muñoz';
+UPDATE hospital.notificar SET curp_paciente = 'PEJU800101HDFJNR03' WHERE nombre_especialista = 'Ricardo Andrés Vargas Herrera';
+UPDATE hospital.notificar SET curp_paciente = 'RUSO930520MDFJNR08' WHERE nombre_especialista =  'Verónica Carolina Orozco Quintana';
+UPDATE hospital.notificar SET curp_paciente = 'MOJO950815HDFJNR09' WHERE nombre_especialista = 'Oscar Daniel González Pineda';
+UPDATE hospital.notificar SET curp_paciente = 'GOLU900215HDFJNR07' WHERE nombre_especialista = 'Diana Lucía Morales Zamora';
+
+-- 15. Atender
+
+UPDATE hospital.atender SET cuidados = 'Hacer ejercicio' WHERE curp_paciente = 'PEJU800101HDFJNR03';
+UPDATE hospital.atender SET cuidados = 'Dejar de jugar videojuegos' WHERE curp_paciente = 'LOAN820415MDFJNR04';
+UPDATE hospital.atender SET cuidados = 'Tener cubrebocas ' WHERE curp_paciente = 'MACA770630HDFJNR05';
+UPDATE hospital.atender SET cuidados = 'No comer chocolate' WHERE curp_paciente = 'FEAM750805MDFJNR06';
+UPDATE hospital.atender SET cuidados = 'No comer cacahuates' WHERE curp_paciente = 'GOLU900215HDFJNR07';
+
+
+
+---     5 DELETES (por tabla)    ---
+
+-- Relaciones
+
+-- 1. Atender
+
+DELETE FROM hospital.atender WHERE curp_paciente = 'MACA770630HDFJNR05';
+DELETE FROM hospital.atender WHERE curp_medico = 'PASA880117HDFRNN18';
+DELETE FROM hospital.atender WHERE curp_medico = 'ORQV920712MDFNCR19';
+DELETE FROM hospital.atender WHERE curp_medico = 'MECP950624MDFNGR17';
+DELETE FROM hospital.atender WHERE curp_medico = 'GOPD891203HDFLNR20';
+DELETE FROM hospital.atender WHERE curp_medico = 'MOZD950101MDFNLR21';
+
+-- 2. Notificar
+
+DELETE FROM hospital.notificar WHERE nombre_especialista = 'Alejandro Iván Paredes Sánchez';
+DELETE FROM hospital.notificar WHERE nombre_especialista = 'Verónica Carolina Orozco Quintana';
+DELETE FROM hospital.notificar WHERE nombre_especialista = 'Patricia Eugenia Méndez Campos';
+DELETE FROM hospital.notificar WHERE nombre_especialista = 'Oscar Daniel González Pineda';
+DELETE FROM hospital.notificar WHERE nombre_especialista = 'Diana Lucía Morales Zamora';
+
+-- 3. Dar de alta
+
+DELETE FROM hospital.dar_de_alta WHERE curp_paciente = 'MACA770630HDFJNR05';
+DELETE FROM hospital.dar_de_alta WHERE curp_paciente = 'FEAM750805MDFJNR06';
+DELETE FROM hospital.dar_de_alta WHERE curp_paciente = 'GOLU900215HDFJNR07';
+DELETE FROM hospital.dar_de_alta WHERE curp_paciente = 'RUSO930520MDFJNR08';
+DELETE FROM hospital.dar_de_alta WHERE curp_paciente = 'MOJO950815HDFJNR09';
+
+-- 4. Trasladar
+
+DELETE FROM hospital.trasladar WHERE ubicacion_nuevo_destino = 'Avenida Esperanza 234, Barrio de la Paz, Región N';
+DELETE FROM hospital.trasladar WHERE ubicacion_nuevo_destino = 'Calle de la Salud 101, Ciudad Nueva, Edo. Central';
+DELETE FROM hospital.trasladar WHERE ubicacion_nuevo_destino = 'Plaza del Valle 345, Zona Centro, Cd Eterna';
+DELETE FROM hospital.trasladar WHERE ubicacion_nuevo_destino = 'Av. del Mar 456, Barrio Horizonte, Región Azul';
+DELETE FROM hospital.trasladar WHERE ubicacion_nuevo_destino = 'Plaza de los Santos 678, Sector Norte, Cd Valle';
+
+-- 5. Usar
+
+DELETE FROM hospital.usar WHERE numero_serie = 'KSJ22334455S6';
+DELETE FROM hospital.usar WHERE curp_medico = 'ORQV920712MDFNCR19';
+DELETE FROM hospital.usar WHERE numero_serie = 'SPQ5566SS7799';
+DELETE FROM hospital.usar WHERE curp_medico = 'GOPD891203HDFLNR20';
+DELETE FROM hospital.usar WHERE numero_serie = 'BH7788990R011'; 
+DELETE FROM hospital.usar WHERE curp_medico = 'VAHR901105HDFNRR16';
+
+-- Entidades
+
+-- 6. Informe financiero
+
+DELETE FROM hospital.informe_financiero WHERE codigo_identificador = 103;
+DELETE FROM hospital.informe_financiero WHERE codigo_identificador = 104;
+DELETE FROM hospital.informe_financiero WHERE codigo_identificador = 105;
+DELETE FROM hospital.informe_financiero WHERE codigo_identificador = 106;
+DELETE FROM hospital.informe_financiero WHERE codigo_identificador = 107;
+
+-- 7. Factura
+
+DELETE FROM hospital.factura WHERE codigo_identificador = 103;
+DELETE FROM hospital.factura WHERE codigo_identificador = 104;
+DELETE FROM hospital.factura WHERE codigo_identificador = 105;
+DELETE FROM hospital.factura WHERE codigo_identificador = 106;
+DELETE FROM hospital.factura WHERE codigo_identificador = 107;
+
+-- 8. Cama
+
+DELETE FROM hospital.cama WHERE numero_cama = 108;
+DELETE FROM hospital.cama WHERE numero_cama = 109;
+DELETE FROM hospital.cama WHERE numero_cama = 102;
+DELETE FROM hospital.cama WHERE numero_cama = 111;
+DELETE FROM hospital.cama WHERE numero_cama = 114;
+DELETE FROM hospital.cama WHERE numero_cama = 101;
+DELETE FROM hospital.cama WHERE numero_cama = 107;
+DELETE FROM hospital.cama WHERE numero_cama = 110;
+DELETE FROM hospital.cama WHERE numero_cama = 112;
+DELETE FROM hospital.cama WHERE numero_cama = 113;
+DELETE FROM hospital.cama WHERE numero_cama = 106;
+DELETE FROM hospital.cama WHERE numero_cama = 105;
+
+-- 9. Habitacion
+
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 4;
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 5;
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 1;
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 6;
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 7;
+DELETE FROM hospital.habitacion WHERE numero_habitacion = 3;
+
+-- 10. Cita
+
+DELETE FROM hospital.cita WHERE nombre_especialista = 'Alejandro Iván Paredes Sánchez';
+DELETE FROM hospital.cita WHERE nombre_especialista = '	Verónica Carolina Orozco Quintana';
+DELETE FROM hospital.cita WHERE nombre_especialista = 'Patricia Eugenia Méndez Campos';
+DELETE FROM hospital.cita WHERE nombre_especialista = 'Oscar Daniel González Pineda';
+DELETE FROM hospital.cita WHERE nombre_especialista = 'Diana Lucía Morales Zamora';
+DELETE FROM hospital.cita WHERE curp_paciente = 'GOLU900215HDFJNR07';
+
+-- 11. Equipo Medico
+
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'KSJ22334455S6';
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'CCG1234567890';
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'SPQ5566SS7799';
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'EJ334455667I7';
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'BH7788990R011';
+DELETE FROM hospital.equipo_medico WHERE numero_serie = 'EQY1122334455';
+
+-- 12. Hospitalizaciones
+
+DELETE FROM hospital.hospitalizaciones_paciente WHERE nombre_propietario = 'Carlos Martínez';
+DELETE FROM hospital.hospitalizaciones_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.hospitalizaciones_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.hospitalizaciones_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.hospitalizaciones_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 13. Visitas ambulatorias
+
+DELETE FROM hospital.visitas_ambulatorias_paciente WHERE nombre_propietario = 'Carlos Martínez';;
+DELETE FROM hospital.visitas_ambulatorias_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.visitas_ambulatorias_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.visitas_ambulatorias_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.visitas_ambulatorias_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 14. Tratamientos previos
+
+DELETE FROM hospital.tratamientos_previos_paciente WHERE nombre_propietario = 'Carlos Martínez';;
+DELETE FROM hospital.tratamientos_previos_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.tratamientos_previos_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.tratamientos_previos_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.tratamientos_previos_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 15. Antescedentes
+
+DELETE FROM hospital.antescedentes_paciente WHERE nombre_propietario = 'Carlos Martínez';
+DELETE FROM hospital.antescedentes_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.antescedentes_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.antescedentes_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.antescedentes_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 16. Alergias
+
+DELETE FROM hospital.alergias_paciente WHERE nombre_propietario = 'Carlos Martínez';;
+DELETE FROM hospital.alergias_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.alergias_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.alergias_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.alergias_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 17. Recetas previas
+
+DELETE FROM hospital.recetas_previas_paciente WHERE nombre_propietario = 'Carlos Martínez';
+DELETE FROM hospital.recetas_previas_paciente WHERE nombre_propietario = 'María Fernández';
+DELETE FROM hospital.recetas_previas_paciente WHERE nombre_propietario = 'Luis Gómez';
+DELETE FROM hospital.recetas_previas_paciente WHERE nombre_propietario = 'Sofía Ruiz';
+DELETE FROM hospital.recetas_previas_paciente WHERE nombre_propietario = 'Jorge Morales';
+
+-- 18. Historial medico
+
+DELETE FROM hospital.historial_medico WHERE nombre_propietario = 'Carlos Martínez';
+DELETE FROM hospital.historial_medico WHERE diagnostico = 'Viruela';
+DELETE FROM hospital.historial_medico WHERE curp_paciente = 'GOLU900215HDFJNR07';
+DELETE FROM hospital.historial_medico WHERE diagnostico = 'Artritis';
+DELETE FROM hospital.historial_medico WHERE curp_paciente = 'MOJO950815HDFJNR09';
+
+-- 19. Correo paciente
+
+DELETE FROM hospital.correo_paciente WHERE correo = 'c.m@gmail.com';
+DELETE FROM hospital.correo_paciente WHERE correo = 'mjrrrk@gmail.com';
+DELETE FROM hospital.correo_paciente WHERE correo = 'shklink@gmail.com';
+DELETE FROM hospital.correo_paciente WHERE correo = 'sofia.ruiz@gmail.com';
+DELETE FROM hospital.correo_paciente WHERE correo = 'jorge.morales@gmail.com';
+
+-- 20. Paciente
+
+DELETE FROM hospital.paciente WHERE nombre = 'Carlos';
+DELETE FROM hospital.paciente WHERE nombre = 'María';
+DELETE FROM hospital.paciente WHERE nombre_completo = 'Luis Gómez Morales';
+DELETE FROM hospital.paciente WHERE curp_paciente = 'RUSO930520MDFJNR08';
+DELETE FROM hospital.paciente WHERE ubicacion_hospital = 'Av. del Mar 456, Barrio Horizonte, Región Azul';
+
+-- 21. Contacto medico
+
+DELETE FROM hospital.contacto_medico WHERE detalles_contacto = '(555) 101-2024';
+DELETE FROM hospital.contacto_medico WHERE curp_medico = 'ORQV920712MDFNCR19';
+DELETE FROM hospital.contacto_medico WHERE curp_medico = 'MECP950624MDFNGR17';
+DELETE FROM hospital.contacto_medico WHERE detalles_contacto = '(555) 606-7070';
+DELETE FROM hospital.contacto_medico WHERE curp_medico = 'MOZD950101MDFNLR21';
+
+-- 22. Horas atencion medico
+
+DELETE FROM hospital.horas_atencion_medico WHERE curp_medico = 'PASA880117HDFRNN18';
+DELETE FROM hospital.horas_atencion_medico WHERE curp_medico = 'ORQV920712MDFNCR19';
+DELETE FROM hospital.horas_atencion_medico WHERE hora_atencion = '04:45 pm';
+DELETE FROM hospital.horas_atencion_medico WHERE hora_atencion = '06:25 pm';
+DELETE FROM hospital.horas_atencion_medico WHERE curp_medico = 'MOZD950101MDFNLR21';
+
+-- 23. Especialidad medico
+
+DELETE FROM hospital.especialidad_medico WHERE curp_medico = 'PASA880117HDFRNN18';
+DELETE FROM hospital.especialidad_medico WHERE especialidad = 'Medicina Virtual';
+DELETE FROM hospital.especialidad_medico WHERE curp_medico = 'MECP950624MDFNGR17';
+DELETE FROM hospital.especialidad_medico WHERE especialidad = 'Psiquiatría';
+DELETE FROM hospital.especialidad_medico WHERE curp_medico = 'MOZD950101MDFNLR21';
+
+-- 24. Medico
+
+DELETE FROM hospital.medico WHERE nombre_medico = 'Alejandro Iván Paredes Sánchez';
+DELETE FROM hospital.medico WHERE nombre_medico = 'Verónica Carolina Orozco Quintana';
+DELETE FROM hospital.medico WHERE apellido_pat_m = 'Méndez';
+DELETE FROM hospital.medico WHERE nombre_medico = 'Oscar Daniel González Pineda';
+DELETE FROM hospital.medico WHERE ubicacion_hospital = 'Av. del Mar 456, Barrio Horizonte, Región Azul';
+
+-- 25. Hospital
+
+DELETE FROM hospital.hospital WHERE nombre_hospital = 'Hospital Don Luis';
+DELETE FROM hospital.hospital WHERE nombre_hospital = 'Instituto de Medicina Integral';
+DELETE FROM hospital.hospital WHERE ubicacion_hospital = 'Avenida del Sol 345, Distrito Jardín, Cd Luminosa';
+DELETE FROM hospital.hospital WHERE ubicacion_hospital = 'Calle Mayor 123, Zona Residencial, Ciudad Vista';
+DELETE FROM hospital.hospital WHERE nombre_hospital = 'Centro de Salud Nova';
+
+
+
+---    5 SELECTS (en general)    ---
+
+SELECT * FROM hospital.hospital WHERE nombre_hospital like 'Instituto%';
+
+SELECT * FROM hospital.cama WHERE ocupacion = 'No';
+
+SELECT especialidad FROM hospital.especialidad_medico WHERE especialidad like 'N%';
+
+SELECT * FROM hospital.informe_financiero WHERE presupuesto > 50000000;
+
+SELECT nombre_especialista , hora FROM hospital.cita;
